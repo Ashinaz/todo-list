@@ -81,15 +81,27 @@ dialog{
   border-radius: 6px;
 }
 
-dialog > div, dialog > div > div{
+dialog > form, dialog > div > div{
   display: flex;
   flex-direction: column;
   padding: 5px;
 }
 
-dialog > div > div > input, textarea{
+dialog > form > div > input, textarea{
   padding: 4px;
   outline: none;
   border: 1px solid var(--black);
   border-radius: 5px;
+}
+
+dialog > form > div > input[type="text"]:focus{
+  border: 1px solid var(--blue)
+}
+
+dialog > form > div > input[type="text"]:valid{
+  border: 1px solid var(--green)
+}
+
+dialog > form > div > input[type="text"]:user-invalid{
+  border: 1px solid var(--red)
 }
