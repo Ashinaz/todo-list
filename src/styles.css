@@ -76,8 +76,20 @@ h1, h2, h3, h4, h5, h6 {
   justify-content: center;
 }
 
+dialog{
+  border: 1px solid var(--black);
+  border-radius: 6px;
+}
+
 dialog > div, dialog > div > div{
   display: flex;
   flex-direction: column;
   padding: 5px;
+}
+
+dialog > div > div > input, textarea{
+  padding: 4px;
+  outline: none;
+  border: 1px solid var(--black);
+  border-radius: 5px;
 }
