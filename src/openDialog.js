@@ -1,4 +1,4 @@
-export default function openDialog(e) {
+export default function openDialog() {
   dialog.showModal()
 }
 
