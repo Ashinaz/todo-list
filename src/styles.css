@@ -76,12 +76,8 @@ h1, h2, h3, h4, h5, h6 {
   justify-content: center;
 }
 
-dialog > div{
+dialog > div, dialog > div > div{
   display: flex;
   flex-direction: column;
-}
-
-dialog > div > div{
-  display: flex;
-  gap: 5px;
+  padding: 5px;
 }
