@@ -4,6 +4,7 @@ export default function closeDialog() {
     dialog.close()
   })
 }
+import newNote from "./getNewNote.js"
 
 const submitBtn = document.querySelector("dialog > form > button")
 
