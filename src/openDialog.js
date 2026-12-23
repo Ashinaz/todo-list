@@ -1,5 +1,5 @@
 export default function openDialog(e) {
-  
+  dialog.showModal()
 }
 
-const newBtn = document.querySelector(".container > button")
+const dialog = document.querySelector(".container > dialog")
