@@ -1,0 +1,27 @@
+{
+  "name": "todo-list",
+  "version": "1.0.0",
+  "description": "",
+  "main": "webpack.common.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ashinaz/todo-list.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Ashinaz/todo-list/issues"
+  },
+  "homepage": "https://github.com/Ashinaz/todo-list#readme",
+  "devDependencies": {
+    "webpack": "^5.114.2",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.4.1",
+    "webpack-merge": "^6.0.1"
+  }
+}
