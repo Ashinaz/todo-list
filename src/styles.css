@@ -81,7 +81,7 @@ dialog{
   border-radius: 6px;
 }
 
-dialog > form, dialog > div > div{
+dialog > form, dialog > form > div{
   display: flex;
   flex-direction: column;
   padding: 5px;
@@ -104,4 +104,12 @@ dialog > form > div > input[type="text"]:valid{
 
 dialog > form > div > input[type="text"]:user-invalid{
   border: 1px solid var(--red)
+}
+
+dialog > form > button{
+  border: 1px solid var(--white);
+  background-color: var(--blue);
+  color: var(--white);
+  border-radius: 5px;
+  padding: 4px;
 }
