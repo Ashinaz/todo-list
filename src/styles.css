@@ -80,3 +80,8 @@ dialog > div{
   display: flex;
   flex-direction: column;
 }
+
+dialog > div > div{
+  display: flex;
+  gap: 5px;
+}
