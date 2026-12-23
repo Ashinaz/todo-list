@@ -2,4 +2,4 @@ export default function openDialog() {
   dialog.showModal()
 }
 
-const dialog = document.querySelector(".container > dialog")
+const dialog = document.querySelector("dialog")
