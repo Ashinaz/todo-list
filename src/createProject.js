@@ -9,4 +9,4 @@ export default function createProject() {
 
 const newProjBtn = document.querySelector(".container > button")
 const projectsContainer = document.querySelector(".project-container")
-export const todos = []
+export let todos = []

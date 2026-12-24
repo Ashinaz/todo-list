@@ -1,10 +1,10 @@
 export default function closeDialog(project) {
   submitBtn.addEventListener("click", e => {
     e.preventDefault()
-    dialog.close(project)
+    dialog.close()
     console.log("New note saved!")
     getTodo()
-    displayTodo()
+    displayTodo(project)
   })
 }
 import getTodo from "./getNewTodo.js"

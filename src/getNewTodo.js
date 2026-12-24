@@ -2,7 +2,7 @@ export default function newTodo() {
   const todo = setNewTodo(title.value, description.value, dueDate.value, priority.checked)
   todos.push(todo)
 }
-import todos from "./createProject.js"
+import { todos } from "./createProject.js"
 
 const title = document.querySelector("#title")
 const description = document.querySelector("#description")
