@@ -1,6 +1,6 @@
 import openDialog from "./openDialog.js"
 export default function dialogHandler(project) {
-  const newBtn = document.createElement
+  const newBtn = document.createElement("button")
   newBtn.addEventListener("click", () => {
     openDialog()
   })
