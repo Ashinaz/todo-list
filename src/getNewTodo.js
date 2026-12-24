@@ -1,6 +1,6 @@
 export default function newTodo() {
   const todo = setNewTodo(title.value, description.value, dueDate.value, priority.checked)
-  console.log(todo)
+  return todo
 }
 
 const title = document.querySelector("#title")
