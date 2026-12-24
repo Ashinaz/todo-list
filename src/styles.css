@@ -113,3 +113,10 @@ dialog > form > button{
   border-radius: 5px;
   padding: 4px;
 }
+
+.project-container{
+  width: 100vw;
+  display: grid;
+  grid-template-rows: repeat(auto-fit, minmax(100px, 1fr));
+  grid-template-columns: 1fr 1fr 1fr;
+}
