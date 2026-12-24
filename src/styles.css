@@ -60,7 +60,7 @@ h1, h2, h3, h4, h5, h6 {
   gap: 10px;
 }
 
-.container > button{
+.container > button, .project-container > div > button{
   width: 100px;
   padding: 8px;
   border: 1px solid white;
