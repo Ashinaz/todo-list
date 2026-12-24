@@ -3,7 +3,7 @@ export default function dialogHandler(project) {
   const newBtn = document.createElement("button")
   newBtn.textContent = "New Todo"
   newBtn.addEventListener("click", () => {
-    openDialog()
+    openDialog(project)
   })
   project.appendChild(newBtn)
 }

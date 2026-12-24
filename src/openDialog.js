@@ -1,6 +1,6 @@
-export default function openDialog() {
+export default function openDialog(project) {
   dialog.showModal()
-  closeDialog()
+  closeDialog(project)
 }
 import closeDialog from "./closeDialog.js"
 
