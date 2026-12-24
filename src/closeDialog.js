@@ -2,10 +2,11 @@ export default function closeDialog() {
   submitBtn.addEventListener("click", e => {
     e.preventDefault()
     dialog.close()
-    newNote()
+    console.log("New note saved!")
+    newTodo()
   })
 }
-import newNote from "./getNewNote.js"
+import newTodo from "./getNewTodo.js"
 
 const submitBtn = document.querySelector("dialog > form > button")
 
