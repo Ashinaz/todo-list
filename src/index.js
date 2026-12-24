@@ -1,4 +1,4 @@
 import "./styles.css"
-import dialogHandler from "./dialogHandler.js"
+import createProject from "./createProject.js"
 
-dialogHandler()
+createProject()
