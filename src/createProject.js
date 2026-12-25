@@ -1,8 +1,10 @@
+import { addProject } from "./projectManager.js"
 import dialogHandler from "./dialogHandler.js"
 export default function createProject() {
   newProjBtn.addEventListener("click", () => {
     const newProjContainer = document.createElement("div")
     const newProj = createProj(newProjContainer)
+    addProject(newProj)
     dialogHandler(newProj)
     projectsContainer.appendChild(newProj.container)
   })
