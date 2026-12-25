@@ -4,6 +4,7 @@ export default function closeDialog(project) {
     dialog.close()
     console.log("New note saved!")
     clearDialog()
+    project.createNewTodo(project)
     displayProjects()
   })
 }
