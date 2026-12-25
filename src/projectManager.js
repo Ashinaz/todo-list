@@ -3,5 +3,9 @@ export { addProject }
 let projects = []
 
 function addProject(project){
-  projects.push
+  console.log("=======================")
+  console.log(`Before adding new project`)
+  projects.push(project)
+  console.log(`After adding new project`)
+  console.log("=======================")
 }
