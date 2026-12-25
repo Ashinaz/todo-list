@@ -5,5 +5,5 @@ export default function dialogHandler(project) {
   newBtn.addEventListener("click", () => {
     openDialog(project)
   })
-  project.appendChild(newBtn)
+  project.container.appendChild(newBtn)
 }
