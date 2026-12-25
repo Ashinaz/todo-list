@@ -40,3 +40,7 @@ const setNewTodo = () => {
   const priority = document.querySelector("#priority").checked
   return { title, description, dueDate, priority }
 }
+
+function newTodo(project) {
+  project.todos.push(setNewTodo())
+}
