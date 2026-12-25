@@ -1,8 +1,14 @@
 import displayTodo from "./displayTodo.js"
-export { addProject }
+export { addProject, displayProjects }
 
 let projects = []
 
 function addProject(project){
   projects.push(project)
+}
+
+function displayProjects(){
+  for(let project of projects){
+    displayTodo(project)
+  }
 }
