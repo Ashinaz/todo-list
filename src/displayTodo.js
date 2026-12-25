@@ -1,5 +1,4 @@
 export default function displayTodo(project) {
-  console.log(project.todos)
   clearProjectDiv(project)
   for (let todo of project.todos) {
     const todoCard = document.createElement("div")

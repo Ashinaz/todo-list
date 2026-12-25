@@ -1,6 +1,5 @@
 export default function newTodo(project) {
-  const todo = setNewTodo()
-  project.todos.push(todo)
+  project.todos.push(setNewTodo())
 }
 
 const setNewTodo = () => {

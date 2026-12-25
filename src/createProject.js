@@ -1,5 +1,6 @@
 import { addProject } from "./projectManager.js"
 import dialogHandler from "./dialogHandler.js"
+import createNewTodo from "./getNewTodo.js"
 export default function createProject() {
   newProjBtn.addEventListener("click", () => {
     const newProjContainer = document.createElement("div")
@@ -23,6 +24,7 @@ const createProj = (projectContainer) => {
     {},
     project,
     addTodo,
+    createNewTodo
   )
 }
 
