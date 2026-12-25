@@ -1,6 +1,6 @@
-export default function newTodo() {
-  const todo = setNewTodo(title.value, description.value, dueDate.value, priority.checked)
-  todos.push(todo)
+export default function newTodo(project) {
+  const todo = setNewTodo()
+  project.todos.push(todo)
 }
 
 const setNewTodo = () => {
