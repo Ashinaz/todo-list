@@ -8,15 +8,11 @@ export default function displayTodo(project) {
     todoCard.appendChild(description)
     todoCard.appendChild(dueDate)
     todoCard.appendChild(priority)
-    project.prepend(todoCard)
-  }
+    project.container.prepend(todoCard)
 }
 
-import { todos } from "./createProject.js"
-
-const todoCard = document.createElement("div")
-todoCard.classList.toggle("todoCard")
-const title = document.createElement("h1")
-const description = document.createElement("p")
-const dueDate = document.createElement("p")
-const priority = document.createElement("p")
+function clearProjectDiv(project) {
+  const newTodoBtn = project.container.lastChild
+  project.container.textContent = ""
+  project.container.appendChild(newTodoBtn)
+}
