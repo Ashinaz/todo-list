@@ -5,11 +5,11 @@ export default function closeDialog(project) {
     console.log("New note saved!")
     getTodo(project)
     clearDialog()
-    displayTodo(project)
+    displayProjects()
   })
 }
 import getTodo from "./getNewTodo.js"
-import displayTodo from "./displayTodo.js"
+import { displayProjects } from "./projectManager.js"
 
 const submitBtn = document.querySelector("dialog > form > button")
 
