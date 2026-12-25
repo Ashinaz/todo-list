@@ -9,4 +9,21 @@ export default function createProject() {
 
 const newProjBtn = document.querySelector(".container > button")
 const projectsContainer = document.querySelector(".project-container")
-export let todos = []
+
+const createProj = (projectContainer) => {
+  let project = {
+    container: projectContainer,
+    todos: []
+  }
+
+  return Object.assign(
+    {},
+    project,
+    addTodo,
+  )
+}
+
+function addTodo(project, todo) {
+  let todos = project.todos
+  todos.push(todo)
+}
