@@ -1,6 +1,8 @@
-export default function newTodo(project) {
-  project.todos.push(setNewTodo())
-}
+export const createNewTodo = (project) => ({
+  newTodo: () => {
+    project.todos.push(setNewTodo())
+  }
+})
 
 const setNewTodo = () => {
   const title = document.querySelector("#title").value
