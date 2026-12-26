@@ -29,7 +29,6 @@ const createProj = (projectContainer) => {
 
 const todo = (project) => ({
   addTodo: (todo) => {
-    let todos = project.todos
-    todos.push(todo)
+    project.todos.push(todo)
   }
 })

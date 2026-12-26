@@ -3,7 +3,8 @@ export default function dialogHandler(project) {
   const newBtn = document.createElement("button")
   newBtn.textContent = "New Todo"
   newBtn.addEventListener("click", () => {
-    openDialog(project)
+    dialog.showModal()
+    closeDialog(project)
   })
   project.container.appendChild(newBtn)
 }
@@ -11,19 +12,15 @@ export default function dialogHandler(project) {
 const dialog = document.querySelector("dialog")
 const submitBtn = document.querySelector("dialog > form > button")
 
-function openDialog(project) {
-  dialog.showModal()
-  closeDialog(project)
-}
-
 function closeDialog(project) {
-  submitBtn.addEventListener("click", e => {
+  submitBtn.addEventListener("click", function closeEvent(e){
     console.log("FORM SUBMITTED FOR NEW TODO")
     e.preventDefault()
     dialog.close()
-    clearDialog()
     project.newTodo()
+    clearDialog()
     displayProjects()
+    submitBtn.removeEventListener("click", closeEvent)
   })
 }
 

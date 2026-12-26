@@ -9,7 +9,6 @@ function addProject(project){
 
 function displayProjects(){
   for(let project of projects){
-    console.log(project)
     displayTodo(project)
   }
 }
