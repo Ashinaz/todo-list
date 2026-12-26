@@ -1,10 +1,11 @@
 import { addProject } from "./projectManager.js"
 import dialogHandler from "./dialogHandler.js"
-import createNewTodo from "./getNewTodo.js"
+import { createNewTodo } from "./getNewTodo.js"
 export default function createProject() {
   newProjBtn.addEventListener("click", () => {
     const newProjContainer = document.createElement("div")
     const newProj = createProj(newProjContainer)
+    console.log(newProj)
     addProject(newProj)
     dialogHandler(newProj)
     projectsContainer.appendChild(newProj.container)
@@ -21,10 +22,9 @@ const createProj = (projectContainer) => {
   }
 
   return Object.assign(
-    {},
     project,
-    addTodo,
-    createNewTodo
+    todo(project),
+    createNewTodo(project),
   )
 }
 
