@@ -1,8 +1,8 @@
 export default function closeDialog(project) {
   submitBtn.addEventListener("click", e => {
+    console.log("FORM SUBMITTED FOR NEW TODO")
     e.preventDefault()
     dialog.close()
-    console.log("New note saved!")
     clearDialog()
     project.newTodo()
     displayProjects()

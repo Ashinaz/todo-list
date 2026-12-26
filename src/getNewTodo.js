@@ -1,5 +1,6 @@
 export const createNewTodo = (project) => ({
   newTodo: () => {
+    console.log(`New Todo Created for ${project}`)
     project.todos.push(setNewTodo())
   }
 })
