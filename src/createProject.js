@@ -1,5 +1,5 @@
 import { addProject } from "./projectManager.js"
-import dialogHandler from "./dialogHandler.js"
+import dialogHandler from "./todoDialogHandler.js"
 import { createNewTodo } from "./getNewTodo.js"
 export default function createProject() {
   newProjBtn.addEventListener("click", () => {
