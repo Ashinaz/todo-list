@@ -16,7 +16,8 @@ const projTitle = document.querySelector("#project-title")
 
 function saveProj(){
   const projectHeader = document.createElement("h1")
-  saveProjBtn.addEventListener("click", function save(){
+  saveProjBtn.addEventListener("click", function save(e){
+    e.preventDefault()
     const newProjContainer = document.createElement("div")
     const newProj = createProj(newProjContainer)
     projectHeader.textContent = projTitle.value
@@ -25,6 +26,7 @@ function saveProj(){
     addProject(newProj)
     dialogHandler(newProj)
     projectsContainer.appendChild(newProj.container)
+    projDialog.close()
     saveProjBtn.removeEventListener("click", save)
   })
 }
