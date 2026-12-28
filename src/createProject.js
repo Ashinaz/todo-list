@@ -8,11 +8,14 @@ export default function createProject() {
     addProject(newProj)
     dialogHandler(newProj)
     projectsContainer.appendChild(newProj.container)
+    projDialog.showModal()
   })
 }
 
 const newProjBtn = document.querySelector(".container > button")
 const projectsContainer = document.querySelector(".project-container")
+const projDialog = document.querySelector(".project-dialog")
+const saveProjBtn = document.querySelector(".project-dialog > form > button")
 
 const createProj = (projectContainer) => {
   let project = {
