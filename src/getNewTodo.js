@@ -14,3 +14,9 @@ const setNewTodo = () => {
   const priority = document.querySelector("#priority").checked
   return { title, description, dueDate, priority }
 }
+
+const dialog = document.querySelector("dialog")
+
+function expandTodo(){
+  
+}
