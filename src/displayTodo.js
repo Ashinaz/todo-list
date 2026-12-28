@@ -8,34 +8,16 @@ export default function displayTodo(project) {
     addContent(todo, project, title, dueDate, todoCard)
   }
 }
-import { clearDialog } from "./todoDialogHandler.js"
+import { addEditBtn } from "./editTodo.js"
 
 function addContent(todo, project, title, dueDate, todoCard) {
   const newTodoBtn = project.container.lastChild
-  const expandBtn = document.createElement("button")
-  expandBtn.addEventListener("click", function expandTodo(){
-    dialogTitle.value = todo.title
-    dialogDescription.value = todo.description
-    dialogDueDate.value = todo.dueDate
-    dialogPriority.checked = todo.priority
-    dialog.showModal()
-    saveBtn.addEventListener("click", function saveEditTodo(e){
-      e.preventDefault()
-      todo.title = dialogTitle.value
-      todo.description = dialogDescription.value
-      todo.dueDate = dialogDueDate.value
-      todo.priority = dialogPriority.checked
-      displayTodo(project)
-      dialog.close()
-      clearDialog()
-      saveBtn.removeEventListener("click", saveEditTodo)
-    })
-  })
   title.textContent = todo.title
   dueDate.textContent = todo.dueDate
+  addEditBtn(todo, project)
   todoCard.appendChild(title)
   todoCard.appendChild(dueDate)
-  todoCard.appendChild(expandBtn)
+  todoCard.appendChild(todo.expandBtn)
   if(todo.priority) {
     project.container.prepend(todoCard)
     todoCard.classList.toggle("priority")
@@ -51,11 +33,3 @@ function clearProjectDiv(project) {
   project.container.textContent = ""
   project.container.appendChild(newTodoBtn)
 }
-
-const dialog = document.querySelector("dialog")
-const saveBtn = document.querySelector("dialog > form > button")
-
-const dialogTitle = document.querySelector("#title")
-const dialogDescription = document.querySelector("#description")
-const dialogDueDate = document.querySelector("#dueDate")
-const dialogPriority = document.querySelector("#priority")

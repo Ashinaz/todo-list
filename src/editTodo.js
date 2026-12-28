@@ -1,0 +1,32 @@
+import displayTodo from "./displayTodo.js"
+import { clearDialog } from "./todoDialogHandler.js"
+export function addEditBtn(todo, project){
+  const expandBtn = document.createElement("button")
+  expandBtn.addEventListener("click", function expandTodo(){
+    title.value = todo.title
+    description.value = todo.description
+    dueDate.value = todo.dueDate
+    priority.checked = todo.priority
+    dialog.showModal()
+    saveBtn.addEventListener("click", function saveEditTodo(e){
+      e.preventDefault()
+      todo.title = title.value
+      todo.description = description.value
+      todo.dueDate = dueDate.value
+      todo.priority = priority.checked
+      displayTodo(project)
+      dialog.close()
+      clearDialog()
+      saveBtn.removeEventListener("click", saveEditTodo)
+    })
+  })
+  todo.expandBtn = expandBtn
+}
+
+const dialog = document.querySelector("dialog")
+const saveBtn = document.querySelector("dialog > form > button")
+
+const title = document.querySelector("#title")
+const description = document.querySelector("#description")
+const dueDate = document.querySelector("#dueDate")
+const priority = document.querySelector("#priority")
