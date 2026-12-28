@@ -35,7 +35,9 @@ function clearProjectDiv(project) {
 }
 
 const dialog = document.querySelector("dialog")
+const saveBtn = document.querySelector("dialog > form > button")
 
-function expandTodo() {
-
-}
+const title = document.querySelector("#title")
+const description = document.querySelector("#description")
+const dueDate = document.querySelector("#dueDate")
+const priority = document.querySelector("#priority")
