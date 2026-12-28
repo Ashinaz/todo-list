@@ -5,7 +5,9 @@ export default function displayTodo(project) {
     todoCard.classList.toggle("todoCard")
     const title = document.createElement("h2")
     const dueDate = document.createElement("p")
-    addContent(todo, project, title, dueDate, todoCard)
+    const expandBtn = document.createElement("button")
+    expandBtn.addEventListener("click", expandTodo)
+    addContent(todo, project, title, dueDate, expandBtn ,todoCard)
   }
 }
 
