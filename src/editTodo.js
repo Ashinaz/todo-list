@@ -25,7 +25,7 @@ export function addEditBtn(todo, project){
 }
 
 const dialog = document.querySelector(".todo-dialog")
-const saveBtn = document.querySelector("dialog > form > button")
+const saveBtn = document.querySelector(".todo-dialog > form > button")
 
 const title = document.querySelector("#title")
 const description = document.querySelector("#description")
