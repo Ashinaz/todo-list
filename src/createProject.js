@@ -15,7 +15,6 @@ const saveProjBtn = document.querySelector(".project-dialog > form > button")
 const projTitle = document.querySelector("#project-title")
 
 function saveProj(){
-  const projTitle = document.querySelector("#project-title")
   const projectHeader = document.createElement("h1")
   saveProjBtn.addEventListener("click", function save(){
     const newProjContainer = document.createElement("div")
@@ -25,6 +24,10 @@ function saveProj(){
     projectsContainer.appendChild(newProj.container)
     saveProjBtn.removeEventListener("click", save)
   })
+}
+
+function clearDialog(){
+  projTitle.value = ""
 }
 
 const createProj = (projectContainer) => {
