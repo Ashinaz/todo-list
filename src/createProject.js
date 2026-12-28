@@ -3,12 +3,8 @@ import dialogHandler from "./todoDialogHandler.js"
 import { createNewTodo } from "./getNewTodo.js"
 export default function createProject() {
   newProjBtn.addEventListener("click", () => {
-    const newProjContainer = document.createElement("div")
-    const newProj = createProj(newProjContainer)
-    addProject(newProj)
-    dialogHandler(newProj)
-    projectsContainer.appendChild(newProj.container)
     projDialog.showModal()
+    saveProj()
   })
 }
 
@@ -16,6 +12,17 @@ const newProjBtn = document.querySelector(".container > button")
 const projectsContainer = document.querySelector(".project-container")
 const projDialog = document.querySelector(".project-dialog")
 const saveProjBtn = document.querySelector(".project-dialog > form > button")
+
+function saveProj(){
+  saveProjBtn.addEventListener("click", function save(){
+    const newProjContainer = document.createElement("div")
+    const newProj = createProj(newProjContainer)
+    addProject(newProj)
+    dialogHandler(newProj)
+    projectsContainer.appendChild(newProj.container)
+    saveProjBtn.removeEventListener("click", save)
+  })
+}
 
 const createProj = (projectContainer) => {
   let project = {
