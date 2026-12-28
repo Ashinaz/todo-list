@@ -6,7 +6,7 @@ export default function dialogHandler(project) {
     dialog.showModal()
     closeDialog(project)
   })
-  project.container.appendChild(newBtn)
+  project.buttonContainer.appendChild(newBtn)
 }
 
 const dialog = document.querySelector(".todo-dialog")

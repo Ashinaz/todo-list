@@ -19,12 +19,15 @@ function saveProj(){
   saveProjBtn.addEventListener("click", function save(e){
     e.preventDefault()
     const newProjContainer = document.createElement("div")
+    const buttonContainer = document.createElement("div")
     const newProj = createProj(newProjContainer)
     projectHeader.textContent = projTitle.value
     newProj.name = projTitle.value
     clearDialog()
     addProject(newProj)
     newProjContainer.appendChild(projectHeader)
+    newProjContainer.appendChild(buttonContainer)
+    newProj.buttonContainer = buttonContainer
     dialogHandler(newProj)
     projectsContainer.appendChild(newProj.container)
     projDialog.close()

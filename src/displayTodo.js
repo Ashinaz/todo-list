@@ -1,4 +1,5 @@
 export default function displayTodo(project) {
+  const projectHeader = project.container.firstChild
   clearProjectDiv(project)
   for (let todo of project.todos) {
     const todoCard = document.createElement("div")
@@ -7,11 +8,11 @@ export default function displayTodo(project) {
     const dueDate = document.createElement("p")
     addContent(todo, project, title, dueDate, todoCard)
   }
+  project.container.prepend(projectHeader)
 }
 import { addEditBtn } from "./editTodo.js"
 
 function addContent(todo, project, title, dueDate, todoCard) {
-  const newTodoBtn = project.container.lastChild
   title.textContent = todo.title
   dueDate.textContent = todo.dueDate
   addEditBtn(todo, project)
@@ -25,7 +26,6 @@ function addContent(todo, project, title, dueDate, todoCard) {
     project.container.appendChild(todoCard)
     todoCard.classList.toggle("non-priority")
   }
-  project.container.appendChild(newTodoBtn)
 }
 
 function clearProjectDiv(project) {
