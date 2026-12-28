@@ -9,7 +9,7 @@ export default function dialogHandler(project) {
   project.container.appendChild(newBtn)
 }
 
-const dialog = document.querySelector("dialog")
+const dialog = document.querySelector(".todo-dialog")
 const submitBtn = document.querySelector("dialog > form > button")
 
 function closeDialog(project) {

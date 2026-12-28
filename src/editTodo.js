@@ -24,7 +24,7 @@ export function addEditBtn(todo, project){
   todo.expandBtn = expandBtn
 }
 
-const dialog = document.querySelector("dialog")
+const dialog = document.querySelector(".todo-dialog")
 const saveBtn = document.querySelector("dialog > form > button")
 
 const title = document.querySelector("#title")
