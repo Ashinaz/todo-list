@@ -5,21 +5,27 @@ export default function displayTodo(project) {
     todoCard.classList.toggle("todoCard")
     const title = document.createElement("h2")
     const dueDate = document.createElement("p")
-    const expandBtn = document.createElement("button")
-    addContent(todo, project, title, dueDate, expandBtn ,todoCard)
+    addContent(todo, project, title, dueDate, todoCard)
   }
 }
 import { clearDialog } from "./todoDialogHandler.js"
 
-function addContent(todo, project, title, dueDate, expandBtn ,todoCard) {
+function addContent(todo, project, title, dueDate, todoCard) {
   const newTodoBtn = project.container.lastChild
+  const expandBtn = document.createElement("button")
   expandBtn.addEventListener("click", function expandTodo(){
     dialogTitle.value = todo.title
     dialogDescription.value = todo.description
     dialogDueDate.value = todo.dueDate
     dialogPriority.checked = todo.priority
     dialog.showModal()
-    saveBtn.addEventListener("click", function saveEditTodo(){
+    saveBtn.addEventListener("click", function saveEditTodo(e){
+      e.preventDefault()
+      todo.title = dialogTitle.value
+      todo.description = dialogDescription.value
+      todo.dueDate = dialogDueDate.value
+      todo.priority = dialogPriority.checked
+      displayTodo(project)
       dialog.close()
       clearDialog()
       saveBtn.removeEventListener("click", saveEditTodo)
