@@ -12,15 +12,21 @@ export default function displayTodo(project) {
 }
 
 function addContent(todo, project, title, description, dueDate, priority, todoCard) {
-    title.textContent = todo.title
-    description.textContent = todo.description
-    dueDate.textContent = todo.dueDate
-    priority.textContent = todo.priority
-    todoCard.appendChild(title)
-    todoCard.appendChild(description)
-    todoCard.appendChild(dueDate)
-    todoCard.appendChild(priority)
+  const newTodoBtn = project.container.lastChild
+  title.textContent = todo.title
+  description.textContent = todo.description
+  dueDate.textContent = todo.dueDate
+  priority.textContent = todo.priority
+  todoCard.appendChild(title)
+  todoCard.appendChild(description)
+  todoCard.appendChild(dueDate)
+  todoCard.appendChild(priority)
+  if(todo.priority) {
     project.container.prepend(todoCard)
+  } else {
+    project.container.appendChild(todoCard)
+  }
+  project.container.appendChild(newTodoBtn)
 }
 
 function clearProjectDiv(project) {
