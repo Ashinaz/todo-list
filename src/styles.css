@@ -49,6 +49,8 @@ h1, h2, h3, h4, h5, h6 {
   --blue: #2C95FF;
   --black: #333333;
   --white: #f4f3f2;
+  --green-sage: #98a869;
+  --forest-green: #636b2f;
   font-family: "Inter", sans-serif;
 }
 
@@ -139,4 +141,13 @@ dialog > form > button{
   box-shadow: 0px 1px 10px 0px rgb(153, 153, 153);
   margin: 10px;
   border-radius: 9px;
+  color:white
+}
+
+.todoCard.priority{
+  background-color: var(--forest-green);
+}
+
+.todoCard.non-priority{
+  background-color: var(--green-sage);
 }

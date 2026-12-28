@@ -23,8 +23,10 @@ function addContent(todo, project, title, description, dueDate, priority, todoCa
   todoCard.appendChild(priority)
   if(todo.priority) {
     project.container.prepend(todoCard)
+    todoCard.classList.toggle("priority")
   } else {
     project.container.appendChild(todoCard)
+    todoCard.classList.toggle("non-priority")
   }
   project.container.appendChild(newTodoBtn)
 }
