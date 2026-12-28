@@ -17,7 +17,7 @@ function addContent(todo, project, title, dueDate, expandBtn ,todoCard) {
   dueDate.textContent = todo.dueDate
   todoCard.appendChild(title)
   todoCard.appendChild(dueDate)
-  todoCard.appendChild(todo.expandBtn)
+  todoCard.appendChild(expandBtn)
   if(todo.priority) {
     project.container.prepend(todoCard)
     todoCard.classList.toggle("priority")
@@ -32,4 +32,10 @@ function clearProjectDiv(project) {
   const newTodoBtn = project.container.lastChild
   project.container.textContent = ""
   project.container.appendChild(newTodoBtn)
+}
+
+const dialog = document.querySelector("dialog")
+
+function expandTodo() {
+
 }
