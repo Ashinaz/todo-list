@@ -14,6 +14,10 @@ import { clearDialog } from "./todoDialogHandler.js"
 function addContent(todo, project, title, dueDate, expandBtn ,todoCard) {
   const newTodoBtn = project.container.lastChild
   expandBtn.addEventListener("click", function expandTodo(){
+    dialogTitle.value = todo.title
+    dialogDescription.value = todo.description
+    dialogDueDate.value = todo.dueDate
+    dialogPriority.checked = todo.priority
     dialog.showModal()
     saveBtn.addEventListener("click", function saveEditTodo(){
       dialog.close()
