@@ -24,7 +24,7 @@ function closeDialog(project) {
   })
 }
 
-function clearDialog() {
+export function clearDialog() {
   const title = document.querySelector("#title")
   const description = document.querySelector("#description")
   const dueDate = document.querySelector("#dueDate")

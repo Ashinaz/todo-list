@@ -9,6 +9,7 @@ export default function displayTodo(project) {
     addContent(todo, project, title, dueDate, expandBtn ,todoCard)
   }
 }
+import { clearDialog } from "./todoDialogHandler.js"
 
 function addContent(todo, project, title, dueDate, expandBtn ,todoCard) {
   const newTodoBtn = project.container.lastChild
@@ -16,6 +17,7 @@ function addContent(todo, project, title, dueDate, expandBtn ,todoCard) {
     dialog.showModal()
     saveBtn.addEventListener("click", function saveEditTodo(){
       dialog.close()
+      clearDialog()
       saveBtn.removeEventListener("click", saveEditTodo)
     })
   })
