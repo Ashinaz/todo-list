@@ -12,6 +12,7 @@ const newProjBtn = document.querySelector(".container > button")
 const projectsContainer = document.querySelector(".project-container")
 const projDialog = document.querySelector(".project-dialog")
 const saveProjBtn = document.querySelector(".project-dialog > form > button")
+const projTitle = document.querySelector("#project-title")
 
 function saveProj(){
   const projTitle = document.querySelector("#project-title")
