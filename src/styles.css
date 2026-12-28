@@ -62,10 +62,13 @@ h1, h2, h3, h4, h5, h6 {
   gap: 10px;
 }
 
-.container > button, .project-container > div > button{
+.container > button,
+.project-container > div > button,
+.todoCard > button{
   width: 100px;
   padding: 8px;
-  border: 1px solid white;
+  margin: 15px 0px 5px 0px;
+  border: 1px solid var(--white);
   background-color: var(--blue);
   color: var(--white);
   border-radius: 5px;
@@ -150,4 +153,9 @@ dialog > form > button{
 
 .todoCard.non-priority{
   background-color: var(--green-sage);
+}
+
+.todoCard > button{
+  background-color: var(--white);
+  color: var(--black)
 }
