@@ -45,7 +45,7 @@ function clearProjectDiv(project) {
 const dialog = document.querySelector("dialog")
 const saveBtn = document.querySelector("dialog > form > button")
 
-const title = document.querySelector("#title")
-const description = document.querySelector("#description")
-const dueDate = document.querySelector("#dueDate")
-const priority = document.querySelector("#priority")
+const dialogTitle = document.querySelector("#title")
+const dialogDescription = document.querySelector("#description")
+const dialogDueDate = document.querySelector("#dueDate")
+const dialogPriority = document.querySelector("#priority")
