@@ -20,6 +20,7 @@ export function addEditBtn(todo, project){
       saveBtn.removeEventListener("click", saveEditTodo)
     })
   })
+  expandBtn.textContent = "See More"
   todo.expandBtn = expandBtn
 }
 
