@@ -6,13 +6,19 @@ export default function displayTodo(project) {
     const title = document.createElement("h2")
     const dueDate = document.createElement("p")
     const expandBtn = document.createElement("button")
-    expandBtn.addEventListener("click", expandTodo)
     addContent(todo, project, title, dueDate, expandBtn ,todoCard)
   }
 }
 
 function addContent(todo, project, title, dueDate, expandBtn ,todoCard) {
   const newTodoBtn = project.container.lastChild
+  expandBtn.addEventListener("click", function expandTodo(){
+    dialog.showModal()
+    saveBtn.addEventListener("click", function saveEditTodo(){
+      dialog.close()
+      saveBtn.removeEventListener("click", saveEditTodo)
+    })
+  })
   title.textContent = todo.title
   dueDate.textContent = todo.dueDate
   todoCard.appendChild(title)
