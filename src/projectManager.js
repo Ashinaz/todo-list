@@ -1,3 +1,4 @@
+import { clearDialog } from "./createProject.js"
 import displayTodo from "./displayTodo.js"
 export { addProject, displayProjects }
 
@@ -8,11 +9,15 @@ function addProject(project){
 }
 
 function displayProjects(){
-  projectsContainer.textContent = ""
   for(let project of projects){
     projectsContainer.appendChild(project.container)
     displayTodo(project)
   }
+}
+
+function loadProject(){
+  clearDialog()
+  displayProjects()
 }
 
 const projectsContainer = document.querySelector(".project-container")
