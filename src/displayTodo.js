@@ -11,12 +11,14 @@ export default function displayTodo(project) {
   project.container.prepend(projectHeader)
 }
 import { addEditBtn } from "./editTodo.js"
+import addDeleteBtn from "./deleteTodo.js"
 
 function addContent(todo, project, title, dueDate, todoCard) {
   const newTodoBtn = project.container.lastChild
   title.textContent = todo.title
   dueDate.textContent = todo.dueDate
   addEditBtn(todo, project)
+  addDeleteBtn(todo, project)
   todoCard.appendChild(title)
   todoCard.appendChild(dueDate)
   todoCard.appendChild(todo.expandBtn)
