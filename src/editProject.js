@@ -1,3 +1,4 @@
+import { displayProjects } from "./projectManager.js"
 export function editProj(project){
   const editBtn = document.createElement("button")
   editBtn.addEventListener("click", function openEditDialog(){
@@ -6,6 +7,7 @@ export function editProj(project){
   saveProjBtn.addEventListener("click", function saveProjEdit(e){
     e.preventDefault()
     project.name = projTitle.value
+    displayProjects()
     projDialog.close()
     saveProjBtn.removeEventListener("click", saveProjEdit)
 })
