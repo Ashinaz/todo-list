@@ -16,9 +16,8 @@ import addCompleteBtn from "./markCompleteTodo.js"
 function addContent(todo, project, title, dueDate) {
   const newTodoBtn = project.container.lastChild
   title.textContent = todo.title
-  dueDate.textContent = todo.dueDate
+  dueDate.textContent = todo.formattedDate
   addEditBtn(todo, project)
-  console.log(todo.container)
   todo.container.appendChild(title)
   todo.container.appendChild(dueDate)
   todo.container.appendChild(todo.expandBtn)

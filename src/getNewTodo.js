@@ -14,5 +14,8 @@ const setNewTodo = () => {
   const priority = document.querySelector("#priority").checked
   const container = document.createElement("div")
   container.classList.toggle("todoCard")
-  return { title, description, dueDate, priority, container }
+
+  const formattedDate = format(dueDate, "'Due Date: 'PPPP")
+
+  return { title, description, formattedDate, priority, container }
 }
