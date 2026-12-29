@@ -1,7 +1,8 @@
 export const createNewTodo = (project) => ({
   newTodo: () => {
     console.log(`New Todo Created for ${project}`)
-    project.todos.push(setNewTodo())
+    const todo = setNewTodo()
+    project.todos.push(todo)
   }
 })
 
@@ -10,5 +11,7 @@ const setNewTodo = () => {
   const description = document.querySelector("#description").value
   const dueDate = document.querySelector("#dueDate").value
   const priority = document.querySelector("#priority").checked
-  return { title, description, dueDate, priority }
+  const container = document.createElement("div")
+  container.classList.toggle("todoCard")
+  return { title, description, dueDate, priority, container }
 }

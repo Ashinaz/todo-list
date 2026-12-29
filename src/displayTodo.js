@@ -2,9 +2,7 @@ export default function displayTodo(project) {
   const projectHeader = project.name
   clearProjectDiv(project)
   for (let todo of project.todos) {
-    const todoCard = document.createElement("div")
-    todoCard.classList.toggle("todoCard")
-    todo.container = todoCard
+    clearTodoContainer(todo)
     const title = document.createElement("h2")
     const dueDate = document.createElement("p")
     addContent(todo, project, title, dueDate)
@@ -20,6 +18,7 @@ function addContent(todo, project, title, dueDate) {
   title.textContent = todo.title
   dueDate.textContent = todo.dueDate
   addEditBtn(todo, project)
+  console.log(todo.container)
   todo.container.appendChild(title)
   todo.container.appendChild(dueDate)
   todo.container.appendChild(todo.expandBtn)
@@ -27,10 +26,12 @@ function addContent(todo, project, title, dueDate) {
   addDeleteBtn(todo, project,)
   if(todo.priority) {
     project.container.prepend(todo.container)
-    todo.container.classList.toggle("priority")
+    todo.container.classList.add("priority")
+    todo.container.classList.remove("non-priority")
   } else {
     project.container.appendChild(todo.container)
-    todo.container.classList.toggle("non-priority")
+    todo.container.classList.add("non-priority")
+    todo.container.classList.remove("priority")
   }
   project.container.appendChild(newTodoBtn)
 }
@@ -39,4 +40,8 @@ function clearProjectDiv(project) {
   const newTodoBtn = project.container.lastChild
   project.container.textContent = ""
   project.container.appendChild(newTodoBtn)
+}
+
+function clearTodoContainer(todo){
+  todo.container.textContent = ""
 }
