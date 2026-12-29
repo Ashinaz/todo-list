@@ -22,7 +22,7 @@ function addContent(todo, project, title, dueDate, todoCard) {
   todoCard.appendChild(title)
   todoCard.appendChild(dueDate)
   todoCard.appendChild(todo.expandBtn)
-  addCompleteBtn(todo, project, todoCard)
+  addCompleteBtn(todoCard)
   addDeleteBtn(todo, project, todoCard)
   if(todo.priority) {
     project.container.prepend(todoCard)

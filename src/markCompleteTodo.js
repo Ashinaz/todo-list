@@ -1,7 +1,8 @@
-export default function addTagCompleteBtn(todo, project, todoCard){
+import { loadProjects } from "./projectManager.js"
+export default function addTagCompleteBtn(todoCard){
   const tagBtn = document.createElement("button")
   tagBtn.addEventListener("click", () => {
-    todoCard.disabled = true
+    todoCard.classList.toggle("complete")
   })
   tagBtn.textContent = "Complete"
   todoCard.appendChild(tagBtn)
