@@ -1,11 +1,12 @@
 export function editProj(project){
   const editBtn = document.createElement("button")
   editBtn.addEventListener("click", function openEditDialog(){
-  projDialog.showModal()
-  projTitle.value = project.name
-  saveProjBtn.addEventListener("click", function saveProjEdit(){
-  project.name = projTitle.value
-  saveProjBtn.removeEventListener("click", saveProjEdit)
+    projDialog.showModal()
+    projTitle.value = project.name
+  saveProjBtn.addEventListener("click", function saveProjEdit(e){
+    e.preventDefault()
+    project.name = projTitle.value
+    saveProjBtn.removeEventListener("click", saveProjEdit)
 })
 })
   project.buttonContainer.appendChild(editBtn)
