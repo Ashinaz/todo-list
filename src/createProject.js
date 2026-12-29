@@ -26,10 +26,10 @@ function saveProj(){
     newProj.name = projTitle.value
     clearDialog()
     addProject(newProj)
-    editProj(project)
     newProjContainer.appendChild(projectHeader)
     newProjContainer.appendChild(buttonContainer)
     newProj.buttonContainer = buttonContainer
+    editProj(project)
     dialogHandler(newProj)
     projectsContainer.appendChild(newProj.container)
     projDialog.close()
