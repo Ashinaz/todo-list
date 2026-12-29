@@ -46,7 +46,7 @@ h1, h2, h3, h4, h5, h6 {
 :root{
   --red: #FF2C2C;
   --green: #2CFF96;
-  --blue: #2C95FF;
+  --blue: #738F70;
   --black: #333333;
   --white: #f4f3f2;
   --green-sage: #98a869;
@@ -76,7 +76,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .container > .header{
   width: 100vw;
-  background-color: var(--forest-green);
+  background-color: var(--blue);
   color: var(--white);
   padding: 10px;
   display: flex;
