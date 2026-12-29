@@ -1,6 +1,7 @@
 import { addProject } from "./projectManager.js"
 import dialogHandler from "./todoDialogHandler.js"
 import { createNewTodo } from "./getNewTodo.js"
+import { editProj } from "./editProject.js"
 export default function createProject() {
   newProjBtn.addEventListener("click", () => {
     projDialog.showModal()
@@ -25,6 +26,7 @@ function saveProj(){
     newProj.name = projTitle.value
     clearDialog()
     addProject(newProj)
+    editProj(project)
     newProjContainer.appendChild(projectHeader)
     newProjContainer.appendChild(buttonContainer)
     newProj.buttonContainer = buttonContainer

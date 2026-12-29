@@ -1,5 +1,5 @@
 import function editProj(project){
-
+  
 }
 
 const projDialog = document.querySelector(".project-dialog")
