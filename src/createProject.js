@@ -23,7 +23,7 @@ function saveProj(){
     const buttonContainer = document.createElement("div")
     const newProj = createProj(newProjContainer)
     projectHeader.textContent = projTitle.value
-    newProj.name = projTitle.value
+    newProj.name = projectHeader
     clearDialog()
     addProject(newProj)
     newProjContainer.appendChild(projectHeader)
@@ -37,7 +37,7 @@ function saveProj(){
   })
 }
 
-function clearDialog(){
+export function clearDialog(){
   projTitle.value = ""
 }
 
