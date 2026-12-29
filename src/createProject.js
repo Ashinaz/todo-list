@@ -21,6 +21,7 @@ function saveProj(){
     e.preventDefault()
     const newProjContainer = document.createElement("div")
     const buttonContainer = document.createElement("div")
+    buttonContainer.classList.toggle("project-buttons")
     const newProj = createProj(newProjContainer)
     projectHeader.textContent = projTitle.value
     newProj.name = projectHeader

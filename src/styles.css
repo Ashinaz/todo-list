@@ -63,11 +63,11 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .container > button,
-.project-container > div > button,
+.project-buttons > button,
 .todoCard > button{
   width: 100px;
   padding: 8px;
-  margin: 15px 0px 5px 0px;
+  margin: 15px 5px 5px 5px;
   border: 1px solid var(--white);
   background-color: var(--blue);
   color: var(--white);
