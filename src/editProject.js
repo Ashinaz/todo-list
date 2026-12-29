@@ -6,10 +6,12 @@ import function editProj(project){
 
 function openEditDialog(){
   projDialog.showModal()
+  projTitle.value = project.name
   saveProjBtn.addEventListener("click", saveProjEdit)
 }
 
 function saveProjEdit(){
+  project.name = projTitle.value
   saveProjBtn.removeEventListener("click", saveProjEdit)
 }
 
