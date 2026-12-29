@@ -12,6 +12,7 @@ export default function displayTodo(project) {
 }
 import { addEditBtn } from "./editTodo.js"
 import addDeleteBtn from "./deleteTodo.js"
+import addCompleteBtn from "./markCompleteTodo.js"
 
 function addContent(todo, project, title, dueDate, todoCard) {
   const newTodoBtn = project.container.lastChild
@@ -21,7 +22,8 @@ function addContent(todo, project, title, dueDate, todoCard) {
   todoCard.appendChild(title)
   todoCard.appendChild(dueDate)
   todoCard.appendChild(todo.expandBtn)
-    addDeleteBtn(todo, project, todoCard)
+  addCompleteBtn(todo, project)
+  addDeleteBtn(todo, project, todoCard)
   if(todo.priority) {
     project.container.prepend(todoCard)
     todoCard.classList.toggle("priority")
