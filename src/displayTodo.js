@@ -18,10 +18,10 @@ function addContent(todo, project, title, dueDate, todoCard) {
   title.textContent = todo.title
   dueDate.textContent = todo.dueDate
   addEditBtn(todo, project)
-  addDeleteBtn(todo, project)
   todoCard.appendChild(title)
   todoCard.appendChild(dueDate)
   todoCard.appendChild(todo.expandBtn)
+    addDeleteBtn(todo, project, todoCard)
   if(todo.priority) {
     project.container.prepend(todoCard)
     todoCard.classList.toggle("priority")
