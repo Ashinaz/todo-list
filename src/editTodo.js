@@ -1,4 +1,4 @@
-import displayTodo from "./displayTodo.js"
+import { loadProjects } from "./projectManager.js"
 import { clearDialog } from "./todoDialogHandler.js"
 export function addEditBtn(todo, project){
   const expandBtn = document.createElement("button")
@@ -15,7 +15,7 @@ export function addEditBtn(todo, project){
       todo.description = description.value
       todo.dueDate = dueDate.value
       todo.priority = priority.checked
-      displayTodo(project)
+      loadProjects()
       dialog.close()
       clearDialog()
       saveBtn.removeEventListener("click", saveEditTodo)
