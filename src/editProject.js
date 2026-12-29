@@ -1,18 +1,14 @@
-import function editProj(project){
+export function editProj(project){
   const editBtn = document.createElement("button")
-  editBtn.addEventListener("click", openEditDialog)
-  project.buttonContainer.appendChild(editBtn)
-}
-
-function openEditDialog(){
+  editBtn.addEventListener("click", function openEditDialog(){
   projDialog.showModal()
   projTitle.value = project.name
-  saveProjBtn.addEventListener("click", saveProjEdit)
-}
-
-function saveProjEdit(){
+  saveProjBtn.addEventListener("click", function saveProjEdit(){
   project.name = projTitle.value
   saveProjBtn.removeEventListener("click", saveProjEdit)
+})
+})
+  project.buttonContainer.appendChild(editBtn)
 }
 
 const projDialog = document.querySelector(".project-dialog")

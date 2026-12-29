@@ -29,7 +29,7 @@ function saveProj(){
     newProjContainer.appendChild(projectHeader)
     newProjContainer.appendChild(buttonContainer)
     newProj.buttonContainer = buttonContainer
-    editProj(project)
+    editProj(newProj)
     dialogHandler(newProj)
     projectsContainer.appendChild(newProj.container)
     projDialog.close()
