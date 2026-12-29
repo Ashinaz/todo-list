@@ -15,6 +15,7 @@ export function editProj(project){
     saveProjBtn.removeEventListener("click", saveProjEdit)
 })
 })
+  editBtn.textContent = "Edit Title"
   project.buttonContainer.appendChild(editBtn)
 }
 
