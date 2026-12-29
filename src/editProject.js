@@ -4,6 +4,11 @@ import function editProj(project){
 }
 
 function openEditDialog(){
+  projDialog.showModal()
+  saveProjBtn.addEventListener("click", saveProjEdit)
+}
+
+function saveProjEdit(){
   
 }
 
