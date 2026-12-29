@@ -1,4 +1,4 @@
-import { displayProjects } from "./projectManager.js"
+import { loadProjects } from "./projectManager.js"
 export default function dialogHandler(project) {
   const newBtn = document.createElement("button")
   newBtn.textContent = "New Todo"
@@ -21,7 +21,7 @@ function closeDialog(project) {
     dialog.close()
     project.newTodo()
     clearDialog()
-    displayProjects()
+    loadProjects()
     submitBtn.removeEventListener("click", closeEvent)
   })
 }

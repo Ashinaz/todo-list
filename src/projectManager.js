@@ -1,6 +1,6 @@
 import { clearDialog } from "./createProject.js"
 import displayTodo from "./displayTodo.js"
-export { addProject, displayProjects }
+export { addProject, loadProjects }
 
 let projects = []
 
@@ -15,7 +15,7 @@ function displayProjects(){
   }
 }
 
-function loadProject(){
+function loadProjects(){
   clearDialog()
   displayProjects()
 }

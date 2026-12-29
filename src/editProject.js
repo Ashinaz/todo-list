@@ -1,5 +1,5 @@
 import { clearDialog } from "./createProject.js"
-import { displayProjects } from "./projectManager.js"
+import { loadProjects } from "./projectManager.js"
 export function editProj(project){
   const editBtn = document.createElement("button")
   editBtn.addEventListener("click", function openEditDialog(){
@@ -10,7 +10,7 @@ export function editProj(project){
     e.preventDefault()
     console.log(project.name)
     project.name.textContent = projTitle.value
-    displayProjects()
+    loadProjects()
     clearDialog()
     projDialog.close()
     saveProjBtn.removeEventListener("click", saveProjEdit)
