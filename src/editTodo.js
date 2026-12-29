@@ -7,6 +7,7 @@ export function addEditBtn(todo, project){
     description.value = todo.description
     dueDate.value = todo.dueDate
     priority.checked = todo.priority
+    dialogTitle.textContent = "Edit Todo"
     dialog.showModal()
     saveBtn.addEventListener("click", function saveEditTodo(e){
       e.preventDefault()
@@ -26,6 +27,7 @@ export function addEditBtn(todo, project){
 
 const dialog = document.querySelector(".todo-dialog")
 const saveBtn = document.querySelector(".todo-dialog > form > button")
+const dialogTitle = document.querySelector(".todo-dialog > form > h2")
 
 const title = document.querySelector("#title")
 const description = document.querySelector("#description")

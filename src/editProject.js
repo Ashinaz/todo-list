@@ -3,6 +3,7 @@ import { displayProjects } from "./projectManager.js"
 export function editProj(project){
   const editBtn = document.createElement("button")
   editBtn.addEventListener("click", function openEditDialog(){
+    dialogTitle.textContent = "Edit Project"
     projDialog.showModal()
     projTitle.value = project.name.textContent
   saveProjBtn.addEventListener("click", function saveProjEdit(e){
@@ -22,3 +23,4 @@ export function editProj(project){
 const projDialog = document.querySelector(".project-dialog")
 const saveProjBtn = document.querySelector(".project-dialog > form > button")
 const projTitle = document.querySelector("#project-title")
+const dialogTitle = document.querySelector(".project-dialog > form > h2")
