@@ -6,6 +6,7 @@ export function editProj(project){
   saveProjBtn.addEventListener("click", function saveProjEdit(e){
     e.preventDefault()
     project.name = projTitle.value
+    projDialog.close()
     saveProjBtn.removeEventListener("click", saveProjEdit)
 })
 })
