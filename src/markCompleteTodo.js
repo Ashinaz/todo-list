@@ -1,3 +1,3 @@
-export default function addTagCompleteBtn(todo, project){
+export default function addTagCompleteBtn(todo, project, todoCard){
 
 }
