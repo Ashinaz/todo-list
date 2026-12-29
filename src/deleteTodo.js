@@ -1,5 +1,5 @@
 import { loadProjects } from "./projectManager.js"
-export default function createDeleteBtn(todo, project, todoCard){
+export default function createDeleteBtn(todo, project){
   const deleteBtn = document.createElement("button")
   deleteBtn.addEventListener("click", function deleteTodo(){
     console.log("Todo Deleted")
@@ -8,5 +8,5 @@ export default function createDeleteBtn(todo, project, todoCard){
     loadProjects()
   })
   deleteBtn.textContent = "Delete"
-  todoCard.appendChild(deleteBtn)
+  todo.container.appendChild(deleteBtn)
 }

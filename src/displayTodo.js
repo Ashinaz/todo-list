@@ -4,9 +4,10 @@ export default function displayTodo(project) {
   for (let todo of project.todos) {
     const todoCard = document.createElement("div")
     todoCard.classList.toggle("todoCard")
+    todo.container = todoCard
     const title = document.createElement("h2")
     const dueDate = document.createElement("p")
-    addContent(todo, project, title, dueDate, todoCard)
+    addContent(todo, project, title, dueDate)
   }
   project.container.prepend(projectHeader)
 }
@@ -14,22 +15,22 @@ import { addEditBtn } from "./editTodo.js"
 import addDeleteBtn from "./deleteTodo.js"
 import addCompleteBtn from "./markCompleteTodo.js"
 
-function addContent(todo, project, title, dueDate, todoCard) {
+function addContent(todo, project, title, dueDate) {
   const newTodoBtn = project.container.lastChild
   title.textContent = todo.title
   dueDate.textContent = todo.dueDate
   addEditBtn(todo, project)
-  todoCard.appendChild(title)
-  todoCard.appendChild(dueDate)
-  todoCard.appendChild(todo.expandBtn)
-  addCompleteBtn(todoCard)
-  addDeleteBtn(todo, project, todoCard)
+  todo.container.appendChild(title)
+  todo.container.appendChild(dueDate)
+  todo.container.appendChild(todo.expandBtn)
+  addCompleteBtn(todo)
+  addDeleteBtn(todo, project,)
   if(todo.priority) {
-    project.container.prepend(todoCard)
-    todoCard.classList.toggle("priority")
+    project.container.prepend(todo.container)
+    todo.container.classList.toggle("priority")
   } else {
-    project.container.appendChild(todoCard)
-    todoCard.classList.toggle("non-priority")
+    project.container.appendChild(todo.container)
+    todo.container.classList.toggle("non-priority")
   }
   project.container.appendChild(newTodoBtn)
 }

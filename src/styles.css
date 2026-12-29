@@ -157,7 +157,6 @@ dialog > form > button{
 
 .todoCard.complete{
   background-color: var(--black);
-  padding: 1000px
 }
 
 .todoCard > button{
